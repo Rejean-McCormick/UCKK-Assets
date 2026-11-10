@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/koa/creative-asset-candidates/draft-1",
+  "title": "Creative asset candidates for UCKK editorial review — proposal only",
+  "description": "Offline candidate exchange. A schema-valid record is not licensed, reviewed by UCKK, canonical, or published. This ID is a local proposed schema identifier and not an adopted inter-repository API.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "producer", "target", "status", "items"],
+  "properties": {
+    "format": {"const": "koa.creative-asset-candidates/draft-1"},
+    "producer": {"enum": ["Karacter", "Kolor"]},
+    "target": {"const": "UCKK-Assets"},
+    "status": {"const": "candidate"},
+    "items": {"type": "array", "maxItems": 1000, "items": {"$ref": "#/$defs/item"}}
+  },
+  "$defs": {
+    "item": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "kind", "title", "locale", "source_format", "studio_review", "uckk_review", "rights", "files", "content"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[A-Za-z0-9._:-]+$"},
+        "kind": {"enum": ["fictional-character", "visual-role-pose"]},
+        "title": {"type": "string", "minLength": 1, "maxLength": 160},
+        "locale": {"enum": ["en", "fr-CA", "und"]},
+        "source_format": {"enum": ["karacter.ekole-character/1", "kolor.studio.export/1"]},
+        "studio_review": {"enum": ["reviewed", "not_reviewed"]},
+        "uckk_review": {"const": "pending"},
+        "rights": {
+          "type": "object", "additionalProperties": false,
+          "required": ["status", "license", "attribution"],
+          "properties": {
+            "status": {"const": "unverified"},
+            "license": {"type": "null"},
+            "attribution": {"type": "null"}
+          }
+        },
+        "files": {"type": "array", "maxItems": 20, "items": {"$ref": "#/$defs/file"}},
+        "content": {"type": "object", "maxProperties": 32}
+      }
+    },
+    "file": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "sha256", "media_type"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1, "maxLength": 256, "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9_./-]+$"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "media_type": {"const": "image/png"}
+      }
+    }
+  }
+}

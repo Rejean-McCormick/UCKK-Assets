@@ -1,0 +1,72 @@
+SMART DUMPER INDEX
+==================
+generated_at: 2026-11-09T16:34:06.680786
+source_root: C:\mycode\UCKK\UCKK_Assets
+mode: snapshot
+zip_file: UCKK_Assets_Code_snapshot.zip
+embedded_index: SMARTDUMP_INDEX.txt
+file_count: 59
+total_bytes: 2062387
+compression: ZIP_DEFLATED level 1
+
+FILES
+-----
+.gitignore	426 bytes
+Auto_Format/king_klown_book_formater letter color.py	53197 bytes
+Auto_Format/king_klown_kdp_6x9_bw.py	95042 bytes
+Auto_Format/uckk_docx_table_local_gui/README_SIMPLE.md	1032 bytes
+Auto_Format/uckk_docx_table_local_gui/requirements.txt	19 bytes
+Auto_Format/uckk_docx_table_local_gui/run_windows_simple.bat	59 bytes
+Auto_Format/uckk_docx_table_local_gui/uckk_docx_table_gui_simple.py	26248 bytes
+Branding_visuel/flyers/preview (8).html	24100 bytes
+Branding_visuel/flyers/uckk-layout-legal-lignes-seulement (1).html	25209 bytes
+Branding_visuel/flyers/uckk-layout-legal-texte-seulement (1).html	24462 bytes
+Branding_visuel/Mots-clésGamma.txt	331 bytes
+Branding_visuel/StyleVisuel.md	10500 bytes
+Cours/Procédure cours-Manuel.txt	0 bytes
+Cours/Standard UCKK des manuels pédagogiques.md	14709 bytes
+Cours/standard_numerotation_heading_guide.md	13073 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/bibliographie-commentee.md	12632 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/Cas_File.md	32555 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/exercices-et-travaux.md	0 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/Guide - Du savoir à l’action v3.md	329734 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/Guide - Du savoir à l’action v4.md	346154 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/guide-d-apprentissage.md	0 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/Outline_Detaille_Manuel.txt	288666 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/Outline_Manuel.md	31396 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/plan-de-cours.md	0 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/presentation-gamma.md	0 bytes
+Cours/Tous_les_cours/des-savoirs-a-l-action/video-powerpoint-narree.md	0 bytes
+Gamma- Intro UCKK.url	153 bytes
+README.md	40260 bytes
+UCKK_Canon_v4/00_index.md	11761 bytes
+UCKK_Canon_v4/01_glossaire.md	27836 bytes
+UCKK_Canon_v4/02_architecture-generale-kOA-UCKK-digital-ecosystem.md	17980 bytes
+UCKK_Canon_v4/03_nomenclature-UCKK.md	29238 bytes
+UCKK_Canon_v4/10_kOA-mouvement.md	11073 bytes
+UCKK_Canon_v4/11_kOA-principes-limites-strategie.md	18487 bytes
+UCKK_Canon_v4/20_UCKK-document-fondateur.md	26178 bytes
+UCKK_Canon_v4/21_UCKK-branding.md	14493 bytes
+UCKK_Canon_v4/22_UCKK-gouvernance-assemblees-inquisiteur.md	24231 bytes
+UCKK_Canon_v4/23_UCKK-defis-theatre-public.md	19316 bytes
+UCKK_Canon_v4/30_UCKK-catalogue-apprentissages-niveaux.md	22498 bytes
+UCKK_Canon_v4/31_UCKK-tronc-commun.md	18834 bytes
+UCKK_Canon_v4/32_voie-grand-jeu-social.md	24283 bytes
+UCKK_Canon_v4/33_voie-architecture-ecosysteme-digital-kOA.md	26558 bytes
+UCKK_Canon_v4/34_voie-metaphysique.md	19783 bytes
+UCKK_Canon_v4/35_voie-architecture-sociotechnique.md	18606 bytes
+UCKK_Canon_v4/36_voie-sciences-politiques.md	19217 bytes
+UCKK_Canon_v4/37_voie-economie.md	17778 bytes
+UCKK_Canon_v4/38_voie-ecologie.md	19932 bytes
+UCKK_Canon_v4/39_voie-linguistique-architecture-du-sens.md	27876 bytes
+UCKK_Canon_v4/40_voie-intelligence-artificielle-gouvernable.md	25034 bytes
+UCKK_Canon_v4/41_voie-intervention-sociale-systemes-humains.md	22166 bytes
+UCKK_Canon_v4/42_UCKK-liste-et-fiches-de-cours.md	82990 bytes
+UCKK_Canon_v4/50_kOA-digital-ecosystem-document-maitre.md	21307 bytes
+UCKK_Canon_v4/51_kOA-digital-ecosystem-architecture-et-modules.md	23359 bytes
+UCKK_Canon_v4/52_kOA-digital-ecosystem-gouvernance-audit-resilience.md	23422 bytes
+UCKK_Canon_v4/60_king-klown-narrative-public-partenaires.md	28234 bytes
+UCKK_Canon_v4/70_chaires-evolution-UCKK.md	21023 bytes
+UCKK_Canon_v4/71_UCKK-continuite-replication-modele-ouvert-univers-cite.md	23327 bytes
+UCKK_Canon_v4/erratum 99_journal-mise-a-jour-corpus-uckk-20260603.md	950 bytes
+UCKK_Canon_v4/Omnia_humiliter_interroga-Note_de_posture_ethique.md	4660 bytes
